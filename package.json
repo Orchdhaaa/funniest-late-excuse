@@ -1,0 +1,1 @@
+{"description":"One sentence: the funniest excuse for arriving late to a meeting.","license":"MIT","main":"main.ts","name":"funniest-late-excuse","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
